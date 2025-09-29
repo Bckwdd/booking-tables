@@ -17,6 +17,9 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+
+    "rest_framework",
+
     "db",
 ]
 
@@ -75,7 +78,7 @@ AUTH_PASSWORD_VALIDATORS = [
 ]
 
 LANGUAGE_CODE = "uk"
-TIME_ZONE = "Europe/Kiev"
+TIME_ZONE = "Europe/Kyiv"
 USE_I18N = True
 USE_TZ = False
 USE_L10N = False
@@ -118,3 +121,6 @@ LOGGING = {
     },
     "loggers": {"": {"level": "INFO", "handlers": ["console", "file"]}},
 }
+
+# BOOKING
+BOOKING_DEFAULT_DURATION_HOURS = 2
